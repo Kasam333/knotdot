@@ -3,126 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Threadwell | Embroidery & Crochet Kits for Beginners, Advanced & DIY</title>
-<meta name="description" content="Premium embroidery and crochet kits: beginner starters, advanced projects and DIY kits like ladies purses, crochet toys, sweaters and keychains.">
+<title>KnotDot. | Embroidery &amp; Crochet Kits — A Touch of Creativity</title>
+<meta name="description" content="KnotDot. crafts curated embroidery and crochet kits for beginners and makers. Make crochet toys, cozy sweaters, stylish ladies purses, keychains and floral hoop art.">
+<link rel="icon" type="image/png" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- Reusable illustrations -->
+<!-- Reusable Line Icons -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <!-- Product art (fill = currentColor, details = --d) -->
-  <symbol id="a-hoop" viewBox="0 0 100 100">
-    <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="7"/>
-    <circle cx="50" cy="50" r="33" fill="currentColor" fill-opacity=".12"/>
-    <g fill="currentColor"><circle cx="50" cy="38" r="8"/><circle cx="62" cy="50" r="8"/><circle cx="50" cy="62" r="8"/><circle cx="38" cy="50" r="8"/></g>
-    <circle cx="50" cy="50" r="6" fill="var(--d)"/>
-    <path d="M50 66 q-2 12 -12 16" stroke="currentColor" stroke-width="3" fill="none" stroke-linecap="round"/>
-    <rect x="44" y="6" width="12" height="9" rx="2" fill="currentColor"/>
-  </symbol>
-  <symbol id="a-bear" viewBox="0 0 100 100">
-    <circle cx="28" cy="24" r="10" fill="currentColor"/><circle cx="72" cy="24" r="10" fill="currentColor"/>
-    <circle cx="50" cy="38" r="24" fill="currentColor"/>
-    <ellipse cx="50" cy="75" rx="26" ry="22" fill="currentColor"/>
-    <ellipse cx="50" cy="44" rx="10" ry="8" fill="var(--d)"/>
-    <circle cx="41" cy="34" r="3" fill="var(--d)"/><circle cx="59" cy="34" r="3" fill="var(--d)"/>
-    <path d="M44 74 h12 M50 62 v26" stroke="var(--d)" stroke-width="2" stroke-dasharray="3 3" fill="none"/>
-  </symbol>
-  <symbol id="a-key" viewBox="0 0 100 100">
-    <circle cx="50" cy="18" r="11" fill="none" stroke="currentColor" stroke-width="5"/>
-    <path d="M50 30 v14" stroke="currentColor" stroke-width="4"/>
-    <circle cx="50" cy="66" r="24" fill="currentColor"/>
-    <path d="M30 60 q20 10 40 0 M28 72 q22 12 44 0" stroke="var(--d)" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-    <circle cx="42" cy="58" r="2.6" fill="var(--d)"/><circle cx="58" cy="58" r="2.6" fill="var(--d)"/>
-  </symbol>
-  <symbol id="a-beanie" viewBox="0 0 100 100">
-    <circle cx="50" cy="14" r="9" fill="currentColor"/>
-    <path d="M14 70 q0 -52 36 -52 q36 0 36 52z" fill="currentColor"/>
-    <rect x="10" y="66" width="80" height="20" rx="8" fill="currentColor"/>
-    <path d="M24 66 v20 M38 66 v20 M52 66 v20 M66 66 v20 M80 66 v20" stroke="var(--d)" stroke-width="2"/>
-    <path d="M26 54 q24 -14 48 0 M32 40 q18 -10 36 0" stroke="var(--d)" stroke-width="2" fill="none"/>
-  </symbol>
-  <symbol id="a-flower" viewBox="0 0 100 100">
-    <rect x="12" y="12" width="76" height="76" rx="10" fill="none" stroke="currentColor" stroke-width="5"/>
-    <path d="M50 82 V50" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
-    <g fill="currentColor"><ellipse cx="50" cy="32" rx="7" ry="12"/><ellipse cx="34" cy="42" rx="7" ry="12" transform="rotate(-50 34 42)"/><ellipse cx="66" cy="42" rx="7" ry="12" transform="rotate(50 66 42)"/></g>
-    <path d="M50 70 q-18 -4 -22 -16 q16 0 22 16z M50 66 q18 -4 22 -16 q-16 0 -22 16z" fill="currentColor"/>
-  </symbol>
-  <symbol id="a-sweater" viewBox="0 0 100 100">
-    <path d="M34 14 q16 12 32 0 l26 18 -10 22 -10 -6 v40 H38 V48 l-10 6 -10 -22z" fill="currentColor"/>
-    <path d="M34 14 q16 12 32 0" stroke="var(--d)" stroke-width="3" fill="none"/>
-    <path d="M42 48 v38 M50 48 v38 M58 48 v38" stroke="var(--d)" stroke-width="2.5" stroke-dasharray="1 5" stroke-linecap="round"/>
-    <path d="M38 86 h24" stroke="var(--d)" stroke-width="3"/>
-  </symbol>
-  <symbol id="a-fox" viewBox="0 0 100 100">
-    <path d="M18 14 l18 14 h28 l18 -14 v38 q0 22 -32 22 q-32 0 -32 -22z" fill="currentColor"/>
-    <path d="M30 56 q20 26 40 0 q-20 6 -40 0z" fill="var(--d)"/>
-    <circle cx="38" cy="46" r="3.4" fill="var(--d)"/><circle cx="62" cy="46" r="3.4" fill="var(--d)"/>
-    <circle cx="50" cy="60" r="4" fill="currentColor"/>
-    <path d="M30 88 q20 8 40 0" stroke="currentColor" stroke-width="6" stroke-linecap="round" fill="none"/>
-  </symbol>
-  <symbol id="a-cardigan" viewBox="0 0 100 100">
-    <path d="M34 12 l16 22 16 -22 26 18 -10 24 -10 -6 v38 H38 V48 l-10 6 -10 -24z" fill="currentColor"/>
-    <path d="M50 34 V86" stroke="var(--d)" stroke-width="3"/>
-    <g fill="var(--d)"><rect x="38" y="46" width="8" height="8" rx="1"/><rect x="38" y="62" width="8" height="8" rx="1"/><rect x="54" y="46" width="8" height="8" rx="1"/><rect x="54" y="62" width="8" height="8" rx="1"/></g>
-  </symbol>
-  <symbol id="a-purse" viewBox="0 0 100 100">
-    <path d="M32 40 q0 -26 18 -26 q18 0 18 26" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>
-    <rect x="14" y="38" width="72" height="48" rx="10" fill="currentColor"/>
-    <path d="M14 52 h72" stroke="var(--d)" stroke-width="2.5"/>
-    <circle cx="50" cy="52" r="5.5" fill="var(--d)"/>
-    <path d="M22 62 h56 M22 70 h56 M22 78 h56 M30 56 v28 M42 56 v28 M54 56 v28 M66 56 v28" stroke="var(--d)" stroke-width="1.2" stroke-opacity=".6"/>
-  </symbol>
-  <symbol id="a-tote" viewBox="0 0 100 100">
-    <path d="M32 34 v-8 a18 18 0 0 1 36 0 v8" fill="none" stroke="currentColor" stroke-width="5"/>
-    <path d="M16 34 h68 l-6 54 H22z" fill="currentColor"/>
-    <g fill="var(--d)"><rect x="30" y="48" width="8" height="8"/><rect x="46" y="48" width="8" height="8"/><rect x="62" y="48" width="8" height="8"/><rect x="38" y="62" width="8" height="8"/><rect x="54" y="62" width="8" height="8"/><rect x="30" y="76" width="8" height="6"/><rect x="46" y="76" width="8" height="6"/><rect x="62" y="76" width="8" height="6"/></g>
-  </symbol>
-  <symbol id="a-bead" viewBox="0 0 100 100">
-    <circle cx="50" cy="14" r="9" fill="none" stroke="currentColor" stroke-width="4"/>
-    <path d="M50 23 v10" stroke="currentColor" stroke-width="3"/>
-    <g fill="currentColor"><circle cx="50" cy="42" r="8"/><circle cx="50" cy="60" r="8"/><circle cx="50" cy="78" r="8"/></g>
-    <path d="M50 86 l-9 8 h18z" fill="currentColor"/>
-    <g fill="var(--d)"><circle cx="47" cy="40" r="2"/><circle cx="47" cy="58" r="2"/><circle cx="47" cy="76" r="2"/></g>
-  </symbol>
-  <symbol id="a-pouch" viewBox="0 0 100 100">
-    <path d="M12 34 q38 -14 76 0 l-6 50 q-32 8 -64 0z" fill="currentColor"/>
-    <path d="M12 34 q38 -14 76 0" stroke="var(--d)" stroke-width="3" fill="none"/>
-    <path d="M40 24 v14 M60 24 v14" stroke="var(--d)" stroke-width="3"/>
-    <path d="M24 58 q8 -8 16 0 t16 0 t16 0 M24 70 q8 -8 16 0 t16 0 t16 0" stroke="var(--d)" stroke-width="2.4" fill="none"/>
-  </symbol>
-
-  <!-- Line icons -->
-  <symbol id="i-embroidery" viewBox="0 0 34 34"><circle cx="17" cy="18" r="12"/><path d="M13 5h8v4h-8zM17 18l5-5m-5 5l-5 5"/></symbol>
-  <symbol id="i-yarn" viewBox="0 0 34 34"><circle cx="17" cy="17" r="12"/><path d="M6 14c8 4 14 4 22 0M7 22c8 -4 14 -4 20 0M13 6c4 8 4 14 0 22M22 6c-4 8 -4 14 0 22"/></symbol>
-  <symbol id="i-purse" viewBox="0 0 34 34"><path d="M10 14c0-7 3-9 7-9s7 2 7 9"/><rect x="4" y="14" width="26" height="16" rx="4"/><path d="M4 20h26"/></symbol>
-  <symbol id="i-toy" viewBox="0 0 34 34"><circle cx="9" cy="8" r="3.5"/><circle cx="25" cy="8" r="3.5"/><circle cx="17" cy="14" r="8"/><path d="M11 29c0-5 3-8 6-8s6 3 6 8z"/></symbol>
-  <symbol id="i-sweater" viewBox="0 0 34 34"><path d="M12 4q5 4 10 0l8 6-3 7-3-2v13H10V15l-3 2-3-7z"/></symbol>
-  <symbol id="i-key" viewBox="0 0 34 34"><circle cx="17" cy="7" r="4"/><path d="M17 11v5"/><circle cx="17" cy="23" r="7"/></symbol>
+  <symbol id="i-embroidery" viewBox="0 0 34 34"><circle cx="17" cy="18" r="11"/><path d="M13 5h8v4h-8zM17 18l5-5m-5 5l-5 5"/></symbol>
+  <symbol id="i-yarn" viewBox="0 0 34 34"><circle cx="17" cy="17" r="11"/><path d="M7 14c7 4 13 4 20 0M8 21c7-4 12-4 18 0M14 7c3 7 3 13 0 20M21 7c-3 7-3 13 0 20"/></symbol>
+  <symbol id="i-purse" viewBox="0 0 34 34"><path d="M11 14c0-6 2.5-8 6-8s6 2 6 8"/><rect x="5" y="14" width="24" height="15" rx="4"/><path d="M5 20h24"/></symbol>
+  <symbol id="i-toy" viewBox="0 0 34 34"><circle cx="10" cy="9" r="3.2"/><circle cx="24" cy="9" r="3.2"/><circle cx="17" cy="15" r="7.5"/><path d="M11 29c0-5 3-7.5 6-7.5s6 2.5 6 7.5z"/></symbol>
+  <symbol id="i-sweater" viewBox="0 0 34 34"><path d="M12 5q5 4 10 0l7 5-2.5 6.5-3-1.8V28H10.5V14.7l-3 1.8L5 10z"/></symbol>
+  <symbol id="i-key" viewBox="0 0 34 34"><circle cx="17" cy="8" r="3.8"/><path d="M17 12v4"/><circle cx="17" cy="23" r="6.5"/></symbol>
 </svg>
 
-<div class="announce">✦ Free shipping on orders above ₹999 &nbsp;|&nbsp; Every kit includes a step-by-step video tutorial ✦</div>
+<div class="announce">
+  <span>✦</span> Curated Embroidery &amp; Crochet Kits <span>✦</span> Everything You Need in One Box <span>✦</span>
+</div>
 
 <header>
   <div class="container nav">
-    <a href="#home" class="logo">
-      <svg viewBox="0 0 30 30" fill="none" stroke="#b05c38" stroke-width="2" stroke-linecap="round"><circle cx="15" cy="15" r="11"/><path d="M6 12c6 3 12 3 18 0M6 19c6-3 12-3 18 0M12 5c3 6 3 14 0 20"/></svg>
-      KnotDot</em>
+    <a href="#home" class="logo-lockup" aria-label="KnotDot Home">
+      <img src="img/logo.png" alt="KnotDot needle and hook mark" class="logo-mark">
+      <img src="img/logo_name.png" alt="KnotDot." class="logo-word">
     </a>
     <nav class="nav-links" id="navLinks">
-      <a href="#levels">Skill Levels</a>
-      <a href="#shop">Shop Kits</a>
+      <a href="#kits">Our Kits</a>
+      <a href="#make">What You Can Make</a>
       <a href="#diy">DIY Purse</a>
+      <a href="#levels">Skill Levels</a>
       <a href="#how">How It Works</a>
-      <a href="#reviews">Reviews</a>
     </nav>
     <div class="nav-cta">
-      <!-- <a href="#" class="cart">Cart<span id="cartCount">0</span></a>
-      <a href="#shop" class="btn btn-primary" style="padding:11px 24px">Shop Now</a>-->
-      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+      <a href="#circle" class="btn btn-primary">Join Waitlist</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">☰</button>
     </div>
   </div>
 </header>
@@ -131,193 +51,289 @@
 <section class="hero" id="home">
   <div class="container hero-grid">
     <div>
-      <span class="eyebrow" style="color:var(--copper-2)">Handcraft kits, thoughtfully curated</span>
-      <h1>Stitch a little <em>calm</em> into every day.</h1>
-      <p>Premium embroidery and crochet kits for every maker. From your very first stitch to heirloom-quality projects, with everything you need in one beautifully packed box.</p>
-      <div class="hero-btns">
-        <a href="#shop" class="btn btn-primary">Explore Kits</a>
-        <a href="#levels" class="btn btn-ghost">Find Your Level</a>
+      <div class="brand-pill">
+        <img src="img/logo.png" alt="">
+        <span>A Touch of Creativity</span>
       </div>
-      <div class="hero-stats">
-        <div><strong>120+</strong><span>Unique kits</span></div>
-        <div><strong>15k+</strong><span>Happy makers</span></div>
-        <div><strong>4.9★</strong><span>Average rating</span></div>
+      <h1>Stitch a little <em>calm</em> into every day.</h1>
+      <p class="hero-lead">Thoughtfully curated embroidery and crochet kits in warm, timeless palettes. From cozy sweaters and playful amigurumi toys to structured ladies purses, every box brings together yarn, tools, and step-by-step guides.</p>
+      <div class="hero-btns">
+        <a href="#make" class="btn btn-primary">See What You Can Make</a>
+        <a href="#kits" class="btn btn-outline">Explore Craft Kits</a>
+      </div>
+      <div class="hero-highlights">
+        <div><strong>All-in-One</strong><span>Yarn, hooks, hoops &amp; tools</span></div>
+        <div><strong>Step-by-Step</strong><span>Printed chart + video guide</span></div>
+        <div><strong>Beginner Friendly</strong><span>Zero prior skill needed</span></div>
       </div>
     </div>
-    <div class="hero-art">
-      <div class="hoop">
-        <svg viewBox="0 0 200 200" fill="none">
-          <g fill="#b05c38"><ellipse cx="100" cy="58" rx="16" ry="30"/><ellipse cx="62" cy="82" rx="16" ry="30" transform="rotate(-60 62 82)"/><ellipse cx="138" cy="82" rx="16" ry="30" transform="rotate(60 138 82)"/><ellipse cx="74" cy="124" rx="16" ry="30" transform="rotate(-140 74 124)"/><ellipse cx="126" cy="124" rx="16" ry="30" transform="rotate(140 126 124)"/></g>
-          <circle cx="100" cy="98" r="15" fill="#1a3326"/>
-          <path d="M100 150 q-4 24 -26 34 M100 160 q20 -4 30 -22" stroke="#1a3326" stroke-width="5" stroke-linecap="round"/>
-          <g stroke="#1a3326" stroke-width="2" stroke-dasharray="4 5" stroke-linecap="round"><path d="M100 70 v-20 M78 98 h-18 M122 98 h18"/></g>
-        </svg>
+
+    <div class="hero-visual">
+      <div class="hero-frame">
+        <img src="img/hero-kits.jpg" alt="KnotDot flat-lay of bamboo embroidery hoop, cotton yarn skeins, wooden crochet hook, brass scissors and craft kit box">
       </div>
-      <div class="float-card fc1"><b>DIY Purse Kit</b>PP canvas + handles included</div>
-      <div class="float-card fc2"><b>New this week</b>Amigurumi Bear</div>
+      <div class="float-card fc1">
+        <b>Complete Craft Box</b>
+        Embroidery hoops &amp; crochet yarn
+      </div>
+      <div class="float-card fc2">
+        <img src="img/logo.png" alt="">
+        <div><b>KnotDot.</b>Made by your hands</div>
+      </div>
     </div>
   </div>
 </section>
 
-<div class="marquee"><div>
-  <span>Embroidery Kits</span>✦<span>Crochet Toys</span>✦<span>Sweater Kits</span>✦<span>Keychains</span>✦<span>DIY Purses</span>✦<span>Beginner Friendly</span>✦
-  <span>Embroidery Kits</span>✦<span>Crochet Toys</span>✦<span>Sweater Kits</span>✦<span>Keychains</span>✦<span>DIY Purses</span>✦<span>Beginner Friendly</span>✦
-</div></div>
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Embroidery Kits</span><i>✦</i><span>Crochet Kits</span><i>✦</i><span>Amigurumi Toys</span><i>✦</i><span>Cozy Sweaters</span><i>✦</i><span>Ladies Purses</span><i>✦</i><span>Cute Keychains</span><i>✦</i><span>Beginner Friendly</span><i>✦</i>
+    <span>Embroidery Kits</span><i>✦</i><span>Crochet Kits</span><i>✦</i><span>Amigurumi Toys</span><i>✦</i><span>Cozy Sweaters</span><i>✦</i><span>Ladies Purses</span><i>✦</i><span>Cute Keychains</span><i>✦</i><span>Beginner Friendly</span><i>✦</i>
+  </div>
+</div>
 
-<!-- CATEGORIES -->
+<!-- QUICK CRAFT CATEGORIES -->
 <section>
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">Shop by craft</span>
-      <h2>What will you make today?</h2>
+      <span class="eyebrow">Explore by craft</span>
+      <h2>Two timeless crafts, endless creations</h2>
+      <p>Start with an embroidery hoop or pick up a crochet hook — each kit turns raw threads and soft cotton yarn into keepsakes you can wear, gift, or carry.</p>
     </div>
     <div class="cats reveal">
-      <a href="#shop" class="cat" data-go="all"><div class="ic"><svg><use href="#i-embroidery"/></svg></div><h4>Embroidery</h4></a>
-      <a href="#shop" class="cat" data-go="all"><div class="ic"><svg><use href="#i-yarn"/></svg></div><h4>Crochet Kits</h4></a>
-      <a href="#shop" class="cat" data-go="diy"><div class="ic"><svg><use href="#i-purse"/></svg></div><h4>DIY Purses</h4></a>
-      <a href="#shop" class="cat" data-go="toys"><div class="ic"><svg><use href="#i-toy"/></svg></div><h4>Crochet Toys</h4></a>
-      <a href="#shop" class="cat" data-go="sweaters"><div class="ic"><svg><use href="#i-sweater"/></svg></div><h4>Sweaters</h4></a>
-      <a href="#shop" class="cat" data-go="keychains"><div class="ic"><svg><use href="#i-key"/></svg></div><h4>Keychains</h4></a>
+      <a href="#make" class="cat" data-go="embroidery"><div class="ic"><svg><use href="#i-embroidery"/></svg></div><h4>Embroidery</h4><small>Floral hoop art</small></a>
+      <a href="#kits" class="cat"><div class="ic"><svg><use href="#i-yarn"/></svg></div><h4>Crochet Kits</h4><small>All-in-one yarn box</small></a>
+      <a href="#make" class="cat" data-go="toys"><div class="ic"><svg><use href="#i-toy"/></svg></div><h4>Crochet Toys</h4><small>Bears &amp; bunnies</small></a>
+      <a href="#make" class="cat" data-go="sweaters"><div class="ic"><svg><use href="#i-sweater"/></svg></div><h4>Sweaters</h4><small>Cardigans &amp; knits</small></a>
+      <a href="#make" class="cat" data-go="purses"><div class="ic"><svg><use href="#i-purse"/></svg></div><h4>Ladies Purses</h4><small>Bags &amp; clutches</small></a>
+      <a href="#make" class="cat" data-go="keychains"><div class="ic"><svg><use href="#i-key"/></svg></div><h4>Keychains</h4><small>Quick bag charms</small></a>
+    </div>
+  </div>
+</section>
+
+<!-- CORE KITS (EMBROIDERY & CROCHET KITS) -->
+<section class="kits-section" id="kits">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">Inside every KnotDot box</span>
+      <h2>Embroidery &amp; Crochet Kits</h2>
+      <p>No hunting for matching threads or the right hook size. Each KnotDot kit arrives neatly packed with hand-picked materials ready for your first stitch.</p>
+    </div>
+
+    <div class="kits-grid">
+      <article class="kit-card reveal">
+        <div class="kit-media">
+          <span class="kit-pill">Embroidery Kits</span>
+          <img src="img/embroidery-kit.jpg" alt="KnotDot Embroidery Kit with bamboo hoop, botanical floral embroidery, floss skeins, needles and pattern card">
+        </div>
+        <div class="kit-body">
+          <h3>Botanical &amp; Starter Embroidery Kits</h3>
+          <p>Pre-printed cotton linen fabric paired with smooth bamboo hoops and richly dyed six-strand floss, designed for slow, mindful evenings.</p>
+          <ul class="kit-list">
+            <li>Pre-printed linen cloth</li>
+            <li>Bamboo embroidery hoop</li>
+            <li>Colour-matched floss skeins</li>
+            <li>Needles &amp; threader</li>
+            <li>Stitch guide card</li>
+          </ul>
+          <div class="kit-foot">
+            <span>Ideal for beginners &amp; wall decor</span>
+            <a href="#make" data-go="embroidery">View hoop projects →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="kit-card reveal">
+        <div class="kit-media">
+          <span class="kit-pill">Crochet Kits</span>
+          <img src="img/crochet-kit.jpg" alt="KnotDot Complete Crochet Kit with kraft box, cream, terracotta, sand and green cotton yarn balls, wooden hooks, stitch markers and stuffing">
+        </div>
+        <div class="kit-body">
+          <h3>Complete Cotton Crochet Kits</h3>
+          <p>Plump balls of soft, split-resistant cotton yarn paired with ergonomic wooden hooks, brass stitch markers, and clear row-by-row instructions.</p>
+          <ul class="kit-list">
+            <li>Soft combed cotton yarn</li>
+            <li>Wooden crochet hooks</li>
+            <li>Brass stitch markers</li>
+            <li>Polyfill &amp; yarn needle</li>
+            <li>Video + pattern booklet</li>
+          </ul>
+          <div class="kit-foot">
+            <span>Make toys, sweaters, purses &amp; more</span>
+            <a href="#make" data-go="all">See creations →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- WHAT YOU CAN MAKE -->
+<section id="make">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">From yarn to keepsakes</span>
+      <h2>What you can make with our kits</h2>
+      <p>Whether you want to crochet an heirloom cardigan, stitch a structured ladies purse, or craft cute stuffed toys for someone special, pick a project that inspires you.</p>
+    </div>
+
+    <div class="tabs reveal" id="tabs">
+      <button class="tab active" data-f="all">All Creations</button>
+      <button class="tab" data-f="toys">Crochet Toys</button>
+      <button class="tab" data-f="sweaters">Sweaters &amp; Cardigans</button>
+      <button class="tab" data-f="purses">Ladies Purses</button>
+      <button class="tab" data-f="keychains">Keychains</button>
+      <button class="tab" data-f="embroidery">Embroidery Art</button>
+    </div>
+
+    <div class="creations">
+      <article class="make-card reveal" data-cat="toys">
+        <div class="make-thumb">
+          <span class="make-tag">Crochet Kit Make</span>
+          <img src="img/make-toys.jpg" alt="Handmade crochet amigurumi teddy bear with terracotta scarf and sage green bunny">
+        </div>
+        <div class="make-info">
+          <small>Amigurumi &amp; Plushies</small>
+          <h3>Crochet Toys &amp; Teddy Bears</h3>
+          <p>Craft huggable teddy bears, floppy-ear bunnies, and woodland animals. Includes soft cotton yarn, hypoallergenic stuffing, and safety eyes.</p>
+          <div class="make-meta"><span>Beginner Friendly</span><span>Weekend Project</span></div>
+        </div>
+      </article>
+
+      <article class="make-card reveal" data-cat="sweaters">
+        <div class="make-thumb">
+          <span class="make-tag">Wearable Knit</span>
+          <img src="img/make-sweaters.jpg" alt="Folded handmade cream ribbed crochet sweater and terracotta-green granny square cardigan">
+        </div>
+        <div class="make-info">
+          <small>Apparel &amp; Outerwear</small>
+          <h3>Cozy Sweaters &amp; Cardigans</h3>
+          <p>Stitch breathable ribbed pullovers and iconic granny-square cardigans with wooden buttons, graded in sizes S to XL with visual stitch charts.</p>
+          <div class="make-meta"><span>Intermediate / Advanced</span><span>Wearable Heirloom</span></div>
+        </div>
+      </article>
+
+      <article class="make-card reveal" data-cat="purses">
+        <div class="make-thumb">
+          <span class="make-tag copper">DIY Signature</span>
+          <img src="img/make-purses.jpg" alt="Handmade structured cream-terracotta crochet ladies handbag with wooden ring handles and forest green woven shoulder purse">
+        </div>
+        <div class="make-info">
+          <small>Bags &amp; Accessories</small>
+          <h3>Ladies Purses &amp; Shoulder Bags</h3>
+          <p>Create structured everyday handbags, wooden-handle totes, and woven evening clutches using colour-matched yarn, PP canvas panels, and clasps.</p>
+          <div class="make-meta"><span>All Hardware Included</span><span>No Sewing Machine</span></div>
+        </div>
+      </article>
+
+      <article class="make-card reveal" data-cat="keychains">
+        <div class="make-thumb">
+          <span class="make-tag">Quick Make</span>
+          <img src="img/make-keychains.jpg" alt="Four handmade crochet keychains: strawberry, daisy flower, honeybee and sage leaf tassel with brass clasps">
+        </div>
+        <div class="make-info">
+          <small>Bag Charms &amp; Gifts</small>
+          <h3>Crochet Keychains &amp; Charms</h3>
+          <p>Perfect evening projects: crochet cute strawberries, daisies, honeybees, and botanical leaf tassels finished with sturdy brass keyring clasps.</p>
+          <div class="make-meta"><span>1–2 Hour Project</span><span>Great for Gifting</span></div>
+        </div>
+      </article>
+
+      <article class="make-card reveal" data-cat="embroidery">
+        <div class="make-thumb">
+          <span class="make-tag">Embroidery Make</span>
+          <img src="img/embroidery-kit.jpg" alt="Botanical wildflower embroidery hoop kit on cream linen with terracotta and green floss">
+        </div>
+        <div class="make-info">
+          <small>Wall Decor &amp; Samplers</small>
+          <h3>Botanical Embroidery Hoops</h3>
+          <p>Turn pre-printed floral templates into framed wall art or cushion accents while mastering satin stitch, French knots, and lazy daisies.</p>
+          <div class="make-meta"><span>Pre-Printed Fabric</span><span>Ready to Hang</span></div>
+        </div>
+      </article>
+
+      <article class="make-card reveal" data-cat="toys purses sweaters keychains embroidery">
+        <div class="make-thumb">
+          <span class="make-tag copper">Gift Bundle</span>
+          <img src="img/hero-kits.jpg" alt="Curated KnotDot gift box containing embroidery hoop, cotton yarn skeins, crochet hook and brass scissors">
+        </div>
+        <div class="make-info">
+          <small>Curated Combos</small>
+          <h3>Multi-Project Craft Boxes</h3>
+          <p>Combine embroidery and crochet essentials in one giftable kraft box — ideal for birthdays, festive hampers, or creative weekend retreats.</p>
+          <div class="make-meta"><span>Gift-Ready Packaging</span><span>All Tools Inside</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- DIY PURSE FEATURE -->
+<section class="feature" id="diy">
+  <div class="container feature-grid">
+    <div class="reveal">
+      <span class="eyebrow">Signature DIY favourite</span>
+      <h2>Make your own <em>boutique-style</em> ladies purse</h2>
+      <p>Our signature DIY handbag kit lets you stitch a crisp, structured ladies purse using PP canvas, plastic canvas sheets, and thick braided cotton yarn — no sewing machine required.</p>
+      <ul class="checks">
+        <li>Pre-cut PP canvas &amp; structured plastic canvas panels</li>
+        <li>Coordinated terracotta, cream &amp; forest-green yarn</li>
+        <li>Wooden ring handles, chain straps, clasp &amp; inner lining</li>
+        <li>Illustrated stitch diagram + step-by-step video guide</li>
+      </ul>
+      <a href="#circle" class="btn btn-dark">Reserve Launch Alert</a>
+    </div>
+    <div class="feature-art reveal">
+      <div class="feature-art-inner">
+        <img src="img/make-purses.jpg" alt="Handmade crochet and canvas ladies purses in cream, terracotta and forest green">
+      </div>
     </div>
   </div>
 </section>
 
 <!-- SKILL LEVELS -->
-<!-- <section class="levels" id="levels">
+<section class="levels" id="levels">
   <div class="container">
     <div class="section-head reveal">
-      <span class="eyebrow">Pick your path</span>
+      <span class="eyebrow">Pick your pace</span>
       <h2>A kit for every skill level</h2>
-      <p>Not sure where to begin? Choose the level that feels right and we'll guide you through each stitch.</p>
+      <p>Never picked up a needle or hook? Or ready for a full-size sweater? Choose the path that matches your mood.</p>
     </div>
     <div class="level-grid">
       <div class="level reveal">
         <div class="num">01</div>
         <h3>Beginner</h3>
-        <p>Your first stitches, made easy. Gentle patterns with pre-printed fabric and chunky yarn.</p>
-        <ul><li>Pre-printed embroidery patterns</li><li>Beginner-friendly cotton yarn</li><li>Video lessons for every stitch</li><li>Ready in 2 to 4 hours</li></ul>
-        <a href="#shop" class="btn btn-dark" data-go="beginner">Shop Beginner</a>
+        <p>Gentle starter kits with pre-printed embroidery fabric, smooth chunky yarn, and slow-paced video tutorials.</p>
+        <ul>
+          <li>Floral starter embroidery hoops</li>
+          <li>Cute crochet keychains &amp; charms</li>
+          <li>First amigurumi bear &amp; bunny</li>
+          <li>Finished in 2 to 4 hours</li>
+        </ul>
       </div>
       <div class="level featured reveal">
-        <span class="badge">Most loved</span>
+        <span class="badge">Most Loved</span>
         <div class="num">02</div>
-        <h3>DIY Kits</h3>
-        <p>Make something you'll actually use. Purses, totes and pouches with all materials included.</p>
-        <ul><li>PP canvas &amp; plastic canvas sheets</li><li>Handles, lining &amp; accessories</li><li>Colour-matched yarn &amp; thread</li><li>Perfect as a gift</li></ul>
-        <a href="#shop" class="btn btn-primary" data-go="diy">Shop DIY</a>
+        <h3>DIY Everyday</h3>
+        <p>Practical handmade pieces you'll carry and show off every day, packed with hardware and lining included.</p>
+        <ul>
+          <li>Structured ladies purses &amp; clutches</li>
+          <li>PP canvas &amp; woven tote bags</li>
+          <li>Handles, clasps &amp; accessories</li>
+          <li>Thoughtful handmade gift sets</li>
+        </ul>
       </div>
       <div class="level reveal">
         <div class="num">03</div>
         <h3>Advanced</h3>
-        <p>Challenge yourself with detailed sampler designs, sweaters and cardigans in premium fibres.</p>
-        <ul><li>Complex stitches &amp; colourwork</li><li>Premium soft yarn blends</li><li>Written + chart patterns</li><li>Weekend to week-long projects</li></ul>
-        <a href="#shop" class="btn btn-dark" data-go="advanced">Shop Advanced</a>
+        <p>Immersive multi-day projects for makers who love textured stitches, colourwork, and heirloom garments.</p>
+        <ul>
+          <li>Granny-square cardigans &amp; sweaters</li>
+          <li>Multi-stitch botanical samplers</li>
+          <li>Detailed written + chart patterns</li>
+          <li>Weekend to week-long makes</li>
+        </ul>
       </div>
-    </div>
-  </div>
-</section> -->
-
-<!-- PRODUCTS -->
-<!-- <section id="shop">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">The collection</span>
-      <h2>Our bestselling kits</h2>
-    </div>
-    <div class="tabs reveal" id="tabs">
-      <button class="tab active" data-f="all">All</button>
-      <button class="tab" data-f="beginner">Beginner</button>
-      <button class="tab" data-f="advanced">Advanced</button>
-      <button class="tab" data-f="diy">DIY</button>
-      <button class="tab" data-f="toys">Toys</button>
-      <button class="tab" data-f="sweaters">Sweaters</button>
-      <button class="tab" data-f="keychains">Keychains</button>
-    </div>
-
-    <div class="products">
-      <article class="card" data-cat="beginner embroidery">
-        <div class="thumb t1"><span class="tag">Beginner</span><svg style="color:#1a3326;--d:#dec7ac"><use href="#a-hoop"/></svg></div>
-        <div class="info"><small>Embroidery</small><h3>Starter Hoop Kit</h3><p>Hoop, fabric, floss &amp; needles with a pre-printed floral.</p>
-        <div class="buy"><div class="price">₹799<s>₹999</s></div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-      <article class="card" data-cat="beginner toys">
-        <div class="thumb t3"><span class="tag">Beginner</span><svg style="color:#f8f1e7;--d:#b05c38"><use href="#a-bear"/></svg></div>
-        <div class="info"><small>Crochet Toy</small><h3>Little Bear Amigurumi</h3><p>Soft cotton yarn, stuffing, safety eyes &amp; hook.</p>
-        <div class="buy"><div class="price">₹899<s>₹1,099</s></div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-      <article class="card" data-cat="beginner keychains">
-        <div class="thumb t4"><span class="tag">Beginner</span><svg style="color:#b05c38;--d:#f8f1e7"><use href="#a-key"/></svg></div>
-        <div class="info"><small>Keychain</small><h3>Crochet Keychain Trio</h3><p>Make three cute charms: berry, bee and bloom.</p>
-        <div class="buy"><div class="price">₹499</div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-      <article class="card" data-cat="beginner">
-        <div class="thumb t2"><span class="tag">Beginner</span><svg style="color:#dec7ac;--d:#1a3326"><use href="#a-beanie"/></svg></div>
-        <div class="info"><small>Crochet</small><h3>Cosy Beanie Kit</h3><p>Chunky yarn beanie with pom-pom, done in an evening.</p>
-        <div class="buy"><div class="price">₹849</div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-
-      <article class="card" data-cat="diy">
-        <div class="thumb t3"><span class="tag diy">DIY</span><svg style="color:#f8f1e7;--d:#b05c38"><use href="#a-purse"/></svg></div>
-        <div class="info"><small>DIY Purse</small><h3>PP Canvas Ladies Purse</h3><p>Canvas, yarn, handles, lining &amp; clasp, all included.</p>
-        <div class="buy"><div class="price">₹1,199<s>₹1,499</s></div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-      <article class="card" data-cat="diy">
-        <div class="thumb t1"><span class="tag diy">DIY</span><svg style="color:#1a3326;--d:#dec7ac"><use href="#a-tote"/></svg></div>
-        <div class="info"><small>DIY Tote</small><h3>Plastic Canvas Tote</h3><p>Sturdy plastic canvas tote with colourful stitch charts.</p>
-        <div class="buy"><div class="price">₹999</div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-      <article class="card" data-cat="diy keychains">
-        <div class="thumb t2"><span class="tag diy">DIY</span><svg style="color:#dec7ac;--d:#1a3326"><use href="#a-bead"/></svg></div>
-        <div class="info"><small>DIY Keychain</small><h3>Beaded Charm Keychain</h3><p>Beads, cord &amp; findings to make 4 charms.</p>
-        <div class="buy"><div class="price">₹449</div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-      <article class="card" data-cat="diy">
-        <div class="thumb t4"><span class="tag diy">DIY</span><svg style="color:#1a3326;--d:#f8f1e7"><use href="#a-pouch"/></svg></div>
-        <div class="info"><small>DIY Pouch</small><h3>Crochet Zip Pouch</h3><p>Cotton yarn, zipper, lining fabric &amp; pattern book.</p>
-        <div class="buy"><div class="price">₹699</div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-
-      <article class="card" data-cat="advanced embroidery">
-        <div class="thumb t4"><span class="tag">Advanced</span><svg style="color:#b05c38;--d:#f8f1e7"><use href="#a-flower"/></svg></div>
-        <div class="info"><small>Embroidery</small><h3>Botanical Sampler</h3><p>12 advanced stitches, silk-finish thread &amp; linen.</p>
-        <div class="buy"><div class="price">₹1,499</div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-      <article class="card" data-cat="advanced sweaters">
-        <div class="thumb t2"><span class="tag">Advanced</span><svg style="color:#dec7ac;--d:#1a3326"><use href="#a-sweater"/></svg></div>
-        <div class="info"><small>Crochet Sweater</small><h3>Cable-Style Sweater Kit</h3><p>Soft merino-blend yarn with sizes S to XL patterns.</p>
-        <div class="buy"><div class="price">₹3,299<s>₹3,799</s></div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-      <article class="card" data-cat="advanced toys">
-        <div class="thumb t3"><span class="tag">Advanced</span><svg style="color:#f8f1e7;--d:#b05c38"><use href="#a-fox"/></svg></div>
-        <div class="info"><small>Crochet Toy</small><h3>Fox &amp; Friends Set</h3><p>Detailed forest-animal set with embroidered faces.</p>
-        <div class="buy"><div class="price">₹1,799</div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-      <article class="card" data-cat="advanced sweaters">
-        <div class="thumb t1"><span class="tag">Advanced</span><svg style="color:#1a3326;--d:#dec7ac"><use href="#a-cardigan"/></svg></div>
-        <div class="info"><small>Crochet Cardigan</small><h3>Granny-Square Cardigan</h3><p>A heirloom cardigan with premium soft cotton blend.</p>
-        <div class="buy"><div class="price">₹3,799</div><button class="add" aria-label="Add to cart">+</button></div></div>
-      </article>
-    </div>
-  </div> -->
-</section>
-
-<!-- DIY FEATURE -->
-<section class="feature" id="diy">
-  <div class="container feature-grid">
-    <div class="reveal">
-      <span class="eyebrow" style="color:var(--copper-2)">Signature DIY kit</span>
-      <h2>Make your own <em>designer-style</em> ladies purse</h2>
-      <p>Our most popular DIY kit. Stitch a structured, stylish purse on PP canvas and plastic canvas, no sewing machine needed. Everything arrives colour-matched and ready.</p>
-      <ul class="checks">
-        <li>Pre-cut PP canvas &amp; plastic canvas panels</li>
-        <li>Premium yarn in coordinated colours</li>
-        <li>Handles, clasp, lining &amp; finishing accessories</li>
-        <li>Illustrated pattern + video walkthrough</li>
-      </ul>
-      <a href="#shop" class="btn btn-primary" data-go="diy">Get the Purse Kit · ₹1,199</a>
-    </div>
-    <div class="feature-art reveal">
-      <svg viewBox="0 0 100 100" style="color:#1a3326;--d:#dec7ac"><use href="#a-purse"/></svg>
     </div>
   </div>
 </section>
@@ -327,41 +343,29 @@
   <div class="container">
     <div class="section-head reveal">
       <span class="eyebrow">Simple &amp; joyful</span>
-      <h2>How it works</h2>
+      <h2>How KnotDot works</h2>
     </div>
     <div class="steps">
-      <div class="step reveal"><h3>Choose a kit</h3><p>Pick by craft and skill level. Every listing shows time and difficulty.</p></div>
-      <div class="step reveal"><h3>Unbox</h3><p>Everything needed arrives in a giftable, eco-friendly box.</p></div>
-      <div class="step reveal"><h3>Learn &amp; stitch</h3><p>Follow the printed pattern and short video tutorials at your pace.</p></div>
-      <div class="step reveal"><h3>Show it off</h3><p>Share your creation with our maker community and tag us.</p></div>
+      <div class="step reveal"><h3>Pick a kit</h3><p>Choose embroidery or crochet based on what you want to make and your skill comfort.</p></div>
+      <div class="step reveal"><h3>Unbox everything</h3><p>Yarn, floss, hooks, hoops, clasps, and needles arrive pre-matched in a neat kraft box.</p></div>
+      <div class="step reveal"><h3>Stitch &amp; learn</h3><p>Follow the printed guide and bite-sized video lessons at your own calm pace.</p></div>
+      <div class="step reveal"><h3>Wear or gift it</h3><p>Carry your handmade purse, wear your sweater, or gift a cozy toy made with love.</p></div>
     </div>
   </div>
 </section>
 
-<!-- REVIEWS -->
-<!-- <section class="reviews" id="reviews">
-  <div class="container">
-    <div class="section-head reveal">
-      <span class="eyebrow">Loved by makers</span>
-      <h2>Stories from our community</h2>
-    </div>
-    <div class="review-grid">
-      <div class="review reveal"><div class="stars">★★★★★</div><p>"I had never held a needle before and my first hoop turned out beautiful. The video guide is a lifesaver."</p><div class="who"><div class="av">P</div><div>Priya S.<span>Beginner embroidery</span></div></div></div>
-      <div class="review reveal"><div class="stars">★★★★★</div><p>"The purse kit is so well packed. Everyone asks where I bought my bag. I made it myself!"</p><div class="who"><div class="av">N</div><div>Neha M.<span>DIY purse kit</span></div></div></div>
-      <div class="review reveal"><div class="stars">★★★★★</div><p>"The sweater kit yarn is divine and the pattern is clear. A truly premium experience from box to finish."</p><div class="who"><div class="av">A</div><div>Aanya K.<span>Advanced sweater</span></div></div></div>
-    </div>
-  </div>
-</section> -->fcart
-
-<!-- NEWSLETTER -->
-<section class="news">
+<!-- LAUNCH CIRCLE / NEWSLETTER -->
+<section class="news" id="circle">
   <div class="container reveal">
-    <h2>Join the Threadwell circle</h2>
-    <p>Get free patterns, new-kit alerts and 10% off your first order.</p>
-    <form id="newsForm">
-      <input type="email" placeholder="Your email address" required>
-      <button type="submit">Subscribe</button>
-    </form>
+    <div class="news-card">
+      <img src="img/main_trans_logo.png" alt="KnotDot. A Touch of Creativity." class="news-logo">
+      <h2>Join the KnotDot maker circle</h2>
+      <p>We are putting the finishing touches on our first seasonal kits. Leave your email for launch updates, free starter patterns, and early-bird access.</p>
+      <form id="newsForm">
+        <input type="email" placeholder="Enter your email address" required aria-label="Email address">
+        <button type="submit">Notify Me</button>
+      </form>
+    </div>
   </div>
 </section>
 
@@ -369,14 +373,43 @@
   <div class="container">
     <div class="foot-grid">
       <div>
-        <a href="#home" class="logo" style="font-size:1.7rem">Knot<em>Dot</em></a>
-        <p>Premium embroidery and crochet kits, designed to make handcrafting joyful for everyone.</p>
+        <a href="#home" aria-label="KnotDot Home">
+          <img src="img/main_trans_logo.png" alt="KnotDot. A Touch of Creativity." class="foot-logo">
+        </a>
+        <p>Curated embroidery and crochet kits designed to bring mindful, handmade joy to every maker.</p>
       </div>
-      <div><h4>Shop</h4><ul><li><a href="#shop">Beginner Kits</a></li><li><a href="#shop">Advanced Kits</a></li><li><a href="#diy">DIY Purses</a></li><li><a href="#shop">Crochet Toys</a></li></ul></div>
-      <div><h4>Help</h4><ul><li><a href="#">Shipping</a></li><li><a href="#">Returns</a></li><li><a href="#">Tutorials</a></li><li><a href="#">FAQ</a></li></ul></div>
-      <div><h4>Contact</h4><ul><li>hello@threadwell.in</li><li>+91 00000 00000</li><li>Mon to Sat, 10am to 7pm</li></ul></div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#kits">Embroidery Kits</a></li>
+          <li><a href="#kits">Crochet Kits</a></li>
+          <li><a href="#diy">DIY Ladies Purses</a></li>
+          <li><a href="#levels">Skill Levels</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>What You Can Make</h4>
+        <ul>
+          <li><a href="#make" data-go="toys">Amigurumi Toys</a></li>
+          <li><a href="#make" data-go="sweaters">Sweaters &amp; Cardigans</a></li>
+          <li><a href="#make" data-go="purses">Ladies Purses</a></li>
+          <li><a href="#make" data-go="keychains">Keychains &amp; Charms</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li>knotdotindia@gmail.com</li>
+          <li><a href="https://www.instagram.com/knotdot.in?knvt=MWp4Mmc2N3pmZW1ndA%3D%3D&utm_source=qr" data-go="keychains">Instagram: @knotdot.in</a></li>
+          <li>Phone: 8849179079</li>
+
+        </ul>
+      </div>
     </div>
-    <div class="copy"><span>© 2026 Threadwell. All rights reserved.</span><span>Handmade with love ♥</span></div>
+    <div class="copy">
+      <span>© 2026 KnotDot. All rights reserved.</span>
+      <span>A Touch of Creativity — Handcrafted with care ♥</span>
+    </div>
   </div>
 </footer>
 
@@ -386,32 +419,27 @@
   document.getElementById('menuBtn').onclick = () => links.classList.toggle('open');
   links.querySelectorAll('a').forEach(a => a.onclick = () => links.classList.remove('open'));
 
-  // Product filter
-  const cards = document.querySelectorAll('.card');
+  // Creations filter
+  const cards = document.querySelectorAll('.make-card');
   const tabs = document.querySelectorAll('.tab');
   function filter(f){
+    if(!f) return;
     tabs.forEach(t => t.classList.toggle('active', t.dataset.f === f));
     cards.forEach(c => c.classList.toggle('hide', f !== 'all' && !c.dataset.cat.split(' ').includes(f)));
   }
   tabs.forEach(t => t.onclick = () => filter(t.dataset.f));
   document.querySelectorAll('[data-go]').forEach(el => el.addEventListener('click', () => filter(el.dataset.go)));
 
-  // Cart counter
-  let count = 0;
-  document.querySelectorAll('.add').forEach(b => b.onclick = () => {
-    document.getElementById('cartCount').textContent = ++count;
-    b.textContent = '✓';
-    setTimeout(() => b.textContent = '+', 900);
-  });
-
   // Scroll reveal
-  const io = new IntersectionObserver(es => es.forEach(e => { if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target);} }), {threshold:.12});
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); }
+  }), {threshold: .08});
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-  // Newsletter
+  // Waitlist form
   document.getElementById('newsForm').onsubmit = e => {
     e.preventDefault();
-    e.target.innerHTML = '<span style="padding:14px 20px;color:#1a3326;font-weight:500">Thank you! Check your inbox for 10% off ✦</span>';
+    e.target.innerHTML = '<span style="padding:13px 22px;color:#1a3326;font-weight:500">Thank you! You’re on the KnotDot early-access list ✦</span>';
   };
 </script>
 </body>
